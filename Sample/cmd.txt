@@ -1,0 +1,20 @@
+curl -X POST -H "Content-Type: application/json" -d '{"serialport":"COM9", "vmserial":" 275180700182", "vmversion":"00.00.02"}' http://127.0.0.1:8080/api/init
+
+curl -X POST -H "Content-Type: application/json" -d '{"authip":"80.66.102.38", "authport":4110, "tmsip":"80.66.102.38", "tmsport":4110}' http://127.0.0.1:8080/api/setcomm
+
+// test
+curl -X POST -H "Content-Type: application/json" -d '{"authip":"80.66.101.213", "authport":4110, "tmsip":"80.66.101.213", "tmsport":4110}' http://127.0.0.1:8080/api/setcomm
+curl -X POST -H "Content-Type: application/json" -d '{"authip":"127.0.0.1", "authport":4110, "tmsip":"127.0.0.1", "tmsport":4110}' http://127.0.0.1:8080/api/setcomm
+
+curl -X POST -H "Content-Type: application/json" -d '{"openloop":"0x07", "closedloop":"0x00"}' http://127.0.0.1:8080/api/paymentoptions
+
+curl -X POST -H "Content-Type: application/json" -d '{}' http://127.0.0.1:8080/api/downloadparams
+
+curl -X POST -H "Content-Type: application/json" -d '{"amount":"000000000005", "currency":"978"}' http://127.0.0.1:8080/api/transaction
+
+curl -X POST -H "Content-Type: application/json" -d '{"amount":"000000000000"}' http://127.0.0.1:8080/api/capture
+
+curl -X POST -H "Content-Type: application/json" -d '{}' http://127.0.0.1:8080/api/reset
+
+curl -X POST -H "Content-Type: application/json" -d '{}' http://127.0.0.1:8080/api/whoareyou
+
